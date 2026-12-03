@@ -29,5 +29,6 @@
 
 ## Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL here.
-- Email: Add your college email address here.
+- LinkedIn: https://www.linkedin.com/in/sachin-sharma-7739b2430
+- Email: sachin.shrmaa24@gmail.com
+
